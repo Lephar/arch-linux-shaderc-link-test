@@ -1,8 +1,7 @@
 cmake_minimum_required(VERSION 3.25)
 
-project(Test)
-
-add_executable(${PROJECT_NAME} test.cpp)
+project(arch-linux-shaderc-link-test)
+add_executable(${PROJECT_NAME} ${PROJECT_NAME}.cpp)
 
 # This one should work according to https://cmake.org/cmake/help/latest/module/FindVulkan.html#imported-targets
 # "Vulkan::shaderc_combined"
